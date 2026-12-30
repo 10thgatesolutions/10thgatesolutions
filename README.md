@@ -10,6 +10,10 @@ We're a software company in Indore, India. We build for companies that don't hav
 
 **[Pura Vida Bitcoin](https://10thgatesolutions.com/work/pura-vida-bitcoin/)** (Costa Rica): a wallet for paying at local shops, with a map of nearby sellers. Runs on Galoy's banking platform. [App Store](https://apps.apple.com/us/app/pura-vida-bitcoin/id6443837514)
 
+### Try one of our demos
+
+**[Referral desk](https://10thgatesolutions.github.io/referral-desk-demo/)**: for therapy clinics that get patients from doctors. It shows who's still waiting for a call, and the doctor can follow each patient without phoning you. It's a demo with made-up patients, so click anything you like.
+
 ### What we can build for you
 
 Mobile apps, websites and online stores, customer portals, AI that sorts emails and forms, and connections between systems that don't talk to each other. We also take over software someone else built and left behind.
