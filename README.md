@@ -14,6 +14,8 @@ We're a software company in Indore, India. We build for companies that don't hav
 
 **[Referral desk](https://10thgatesolutions.github.io/referral-desk-demo/)**: for therapy clinics that get patients from doctors. It shows who's still waiting for a call, and the doctor can follow each patient without phoning you. It's a demo with made-up patients, so click anything you like.
 
+**[Order desk](https://10thgatesolutions.github.io/order-desk-demo/)**: for distributors who retype customers' purchase orders. It reads the PDF or email, matches each line to a product list and points out wrong codes and old prices. The products and companies are made up.
+
 ### What we can build for you
 
 Mobile apps, websites and online stores, customer portals, AI that sorts emails and forms, and connections between systems that don't talk to each other. We also take over software someone else built and left behind.
